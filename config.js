@@ -11,4 +11,4 @@
  * click the gear icon (⚙) in the top navigation bar and paste a new URL —
  * it's saved in the visitor's browser and overrides this file.
  */
-window.PUJAMITR_API_BASE = "https://YOUR-BACKEND-URL.onrender.com/api/v1";
+window.PUJAMITR_API_BASE = "https://pujamitr-backend.onrender.com/api/v1";
